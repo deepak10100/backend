@@ -1,3 +1,2 @@
-const data = require('./index');
-console.log(data.a);
-// console.log(b);
+const data = require('./index.js');
+console.log(data)
